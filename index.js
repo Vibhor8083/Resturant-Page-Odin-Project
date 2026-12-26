@@ -1,7 +1,10 @@
 import loadHome from "./home.js"
+import loadMenu from "./menu.js"
 const div = document.querySelector(".third")
+const txt = document.querySelector(".text");
 function showTab(loadTab){
    div.textContent = ""
+   txt.textContent = ""
    loadTab()
 }
 const home = document.querySelector(".home")

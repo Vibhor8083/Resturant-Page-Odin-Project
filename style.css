@@ -1,8 +1,9 @@
-*{
+* {
     margin: 0;
-    padding: 0;;
+    padding: 0;
 }
-.first{
+
+.first {
     background-image:
         radial-gradient(circle at top left, rgba(0, 0, 0, 0.7), transparent 60%),
         radial-gradient(circle at top right, rgba(0, 0, 0, 0.7), transparent 60%),
@@ -14,86 +15,165 @@
     background-size: cover;
     background-position: center;
 }
-.nav{
+
+.nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 30px 50px;
 }
-.left, .right{
+
+.left,
+.right {
     display: flex;
     gap: 30px
 }
-button{
+
+.first button {
     background-color: transparent;
     border-color: transparent;
     color: white;
     font-size: 16px;
 }
-.second{
+
+.second {
     display: flex;
-    background-color: rgb(14, 38, 14);
+    background-color: rgba(32, 57, 32, 0.886);
     align-items: center;
     height: 10vh;
     padding: 0px 100px;
     color: rgb(255, 255, 255);
     gap: 40px;
 }
-.form{
+
+.form {
     display: flex;
     gap: 80px;
     align-items: center;
 }
-.date, .time{
+
+.date,
+.time {
     display: flex;
     align-items: center;
     gap: 20px;
 }
-input{
+
+input {
     width: 100px;
     height: 35px;
 }
-select{
+
+select {
     width: 100px;
-    height: 40px;;
+    height: 40px;
+    ;
 }
 
-.reservation{
+.reservation {
     display: flex;
     gap: 20px;
 }
-.line{
+
+.line {
     height: 6vh;
     background-color: white;
     width: 2px;
 }
-.textArea{
+
+.textArea {
     display: flex;
     flex-direction: column;
 }
-.firstText{
+
+.firstText {
     font-size: 20px;
 }
-.secondText{
+
+.secondText {
     font-size: 26px;
 }
-.submit{
-    background-color:antiquewhite;
+
+.submit {
+    background-color: antiquewhite;
     padding: 10px 40px;
     color: black;
 }
-.third{
-    height: 40vh;
+
+.text {
+    width: 400px;
     display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 40px;
+    flex-direction: column;
+    gap: 15px;
+    padding: 50px 100px;
 }
+
+.text h1 {
+    font-size: 50px;
+    color: white;
+}
+
+.text span {
+    font-size: 50px;
+    color: orange;
+    font-style: italic;
+}
+
+.text p {
+    color: rgba(255, 255, 255, 0.615);
+    font-size: 16px;
+}
+
+.text button {
+    box-sizing: border-box;
+    font-size: 18px;
+    width: 260px;
+    height: 50px;
+    padding: 5px 30px;
+    background-color: rgb(11, 40, 11);
+    border: none;
+}
+
+.third {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 40px 400px;
+    background-color: rgba(255, 228, 196, 0.436);
+    gap: 20px;
+}
+
+.buttons{
+    display: flex;
+    gap: 30px;
+}
+
+.third button {
+    padding: 5px 10px;
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 17px;
+    font-weight: 550;
+}
+
+.underline {
+    color: green;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: underline;
+    text-decoration-color: orange;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
 .menu-container {
+    width: 100%;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
     gap: 30px;
-    padding: 30px;
+    padding: 15px 30px 15px;
 }
 
 .menu-card {
@@ -128,3 +208,47 @@ select{
     font-size: 15px;
     font-weight: 600;
 }
+.display{
+    display: grid;
+    grid-template: 200px 200px/ 450px 450px 450px;
+    gap: 30px 30px;
+}
+
+.card{
+    display: flex;
+     align-items: center;
+     gap: 20px;
+     border: 2px solid rgb(255, 228, 196);
+     border-radius: 10px;
+     padding: 0px 15px;
+}
+
+.right2{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card img{
+    width: 160px;
+    height: 180px;
+    border-radius: 10px;
+}
+
+.viewMore img{
+    width: 20px;
+    height: 20px;
+}
+
+.singleItem{
+    display: grid;
+    grid-template-columns: 150px 40px;
+    gap: 40px
+}
+
+.viewMore{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+

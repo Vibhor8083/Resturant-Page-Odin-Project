@@ -21,11 +21,40 @@ const menuItems = [
     }
 ];
 export default function loadHome() {
-    const menuContainer = document.querySelector(".third");
+    const txt = document.querySelector(".text")
+    const heading = document.createElement("h1")
+    heading.textContent = "SAVOR "
+    const span = document.createElement("span")
+    span.textContent = "the "
+    heading.appendChild(document.createElement("br"));
+    heading.appendChild(span);
+    heading.append("MOMENT")
+    const description = document.createElement("p");
 
+    description.textContent =
+        "A seasonal menu inspired by locally sourced ingredients, thoughtfully prepared and beautifully served.";
+    const button = document.createElement("button")
+    button.textContent = "EXPLORE OUR MENU"
+    txt.appendChild(heading);
+    txt.appendChild(description);
+    txt.appendChild(button);
+
+    const third = document.querySelector(".third");
+    const h5 = document.createElement("h5");
+    const h1 = document.createElement("h1")
+    h5.textContent = "MENU PREVIEW";
+    h1.textContent = "CULINARY HIGHLIGHTS";
+    third.appendChild(h5);
+    third.appendChild(h1);
+    const menuContainer = document.createElement("div")
+    menuContainer.classList.add("menu-container")
+    third.appendChild(menuContainer);
+    const p = document.createElement("p");
+    p.classList.add("underline")
+    p.textContent = "VEIW FULL MENU"
+    third.appendChild(p);
     menuItems.forEach((item) => {
 
-        // Create a card div
         const card = document.createElement("div");
         card.classList.add("menu-card");
 
